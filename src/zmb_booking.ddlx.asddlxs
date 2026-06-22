@@ -1,0 +1,51 @@
+@Metadata.layer: #CORE
+annotate entity ZCV_BOOKING with
+{
+  @UI.facet: [
+                 { id: 'Booking',
+                 purpose: #STANDARD,
+                 type: #IDENTIFICATION_REFERENCE,
+                 label: 'Booking',
+                 position: 10 },
+
+                 { id: 'Booksupp',
+                  purpose: #STANDARD,
+                  type: #LINEITEM_REFERENCE,
+                   label: 'Booking Supplement',
+                   position: 20,
+                    targetElement:'_Bookingsuppl'} ]
+  TravelId;
+  @UI: {  lineItem: [ { position: 30 } ],
+  identification: [ { position: 30 } ]
+  }
+  BookingId;
+  @UI: {  lineItem: [ { position: 30 } ],
+  identification: [ { position: 30 } ]
+  }
+  BookingDate;
+  @UI: {  lineItem: [ { position: 30 } ],
+  identification: [ { position: 30 } ]
+  }
+  CustomerId;
+  @UI: {  lineItem: [ { position: 30 } ],
+  identification: [ { position: 30 } ]
+  }
+  CarrierId;
+  @UI: {  lineItem: [ { position: 30 } ],
+  identification: [ { position: 30 } ]
+  }
+  ConnectionId;
+  @UI: {  lineItem: [ { position: 30 } ],
+  identification: [ { position: 30 } ]
+  }
+  FlightDate;
+  @UI: {  lineItem: [ { position: 30 } ],
+  identification: [ { position: 30 } ]
+  }
+  FlightPrice;
+  @UI: {  lineItem: [ { position: 30 } ],
+  identification: [ { position: 30 } ]
+  }
+  CurrencyCode;
+
+}

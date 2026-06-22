@@ -1,0 +1,6 @@
+@EndUserText.label: 'Service Definition for Travel'
+define service ZS_TRAVEL {
+  expose ZCV_TRAVEL   as Travel;
+  expose ZCV_BOOKING  as Booking;
+  expose ZCV_BOOKSUPP as Booksupp;
+}
